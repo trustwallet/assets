@@ -1,20 +1,24 @@
 {
-    "name": "URST",
-    "symbol": "URST",
-    "type": "SPL",
-    "decimals": 6,
-    "description": "URST is a Token-2022 asset on Solana. The reserve program issues and redeems URST one-for-one against USDT held in its on-chain vault. Outstanding supply is capped at 10 billion URST. Transfers between accounts carry a 0.5% fee.",
-    "website": "https://lume-monitor.vercel.app",
-    "explorer": "https://solscan.io/token/DEX42i3frof9zdMW8xHZ7WNDWMqFGUy6ZYmrnHVtC1XT",
-    "status": "active",
-    "id": "DEX42i3frof9zdMW8xHZ7WNDWMqFGUy6ZYmrnHVtC1XT",
-    "links": [
-        {
-            "name": "x",
-            "url": "https://x.com/URSTReserve"
-        }
-    ],
-    "tags": [
-        "stablecoin"
-    ]
+  "name": "URST",
+  "symbol": "URST",
+  "type": "SPL",
+  "decimals": 6,
+  "description": "URST is a Token-2022 asset on Solana. The reserve program issues and redeems URST one-for-one against USDT held in its on-chain vault. Outstanding supply is capped at 10 billion URST. Transfers between accounts carry a 0.5% fee.",
+  "website": "https://lume-monitor.vercel.app",
+  "explorer": "https://solscan.io/token/DEX42i3frof9zdMW8xHZ7WNDWMqFGUy6ZYmrnHVtC1XT",
+  "status": "active",
+  "id": "DEX42i3frof9zdMW8xHZ7WNDWMqFGUy6ZYmrnHVtC1XT",
+  "links": [
+    {
+      "name": "x",
+      "url": "https://x.com/URSTReserve"
+    },
+    {
+      "name": "docs",
+      "url": "https://lume-monitor.vercel.app/docs"
+    }
+  ],
+  "tags": [
+    "stablecoin"
+  ]
 }
