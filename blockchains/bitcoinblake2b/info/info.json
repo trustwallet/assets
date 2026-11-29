@@ -1,0 +1,16 @@
+{
+    "name": "Bitcoin Blake2b",
+    "website": "https://bitcoin-blake2b.org/",
+    "description": "Bitcoin Blake2b is a Bitcoin fork that uses BLAKE2b proof of work. XBT is the native coin of the network.",
+    "explorer": "https://mempool.guide/",
+    "symbol": "XBT",
+    "type": "coin",
+    "decimals": 8,
+    "status": "active",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/bitcoinknots/bitcoin"
+        }
+    ]
+}
