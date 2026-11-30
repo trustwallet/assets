@@ -1,0 +1,24 @@
+{
+    "name": "Tether USD",
+    "type": "BEP20",
+    "symbol": "USDT",
+    "decimals": 18,
+    "description": "Tether gives you the joint benefits of open blockchain technology and traditional currency by converting your cash into a stable digital currency equivalent.",
+    "website": "https://tether.to",
+    "explorer": "https://bscscan.com/token/0x5eD3fD657B331711Fc12648Ff69Ec19F3fD48dCD",
+    "status": "active",
+    "id": "0x5eD3fD657B331711Fc12648Ff69Ec19F3fD48dCD",
+    "tags": [
+        "stablecoin"
+    ],
+    "links": [
+        {
+            "name": "coinmarketcap",
+            "url": "https://coinmarketcap.com/currencies/tether/"
+        },
+        {
+            "name": "coingecko",
+            "url": "https://coingecko.com/en/coins/tether/"
+        }
+    ]
+}
