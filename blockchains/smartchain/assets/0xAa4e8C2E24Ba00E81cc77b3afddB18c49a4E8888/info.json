@@ -10,9 +10,19 @@
   "id": "0xAa4e8C2E24Ba00E81cc77b3afddB18c49a4E8888",
   "links": [
     {
+      "name": "website",
+      "url": "https://dexscreener.com/bsc/0x4deFBF19A840fa2e33f890F1bD5bFdA53659DE48"
+    },
+    {
       "name": "explorer",
+      "url": "https://bscscan.com/token/0xAa4e8C2E24Ba00E81cc77b3afddB18c49a4E8888"
+    },
+    {
+      "name": "whitepaper",
       "url": "https://bscscan.com/token/0xAa4e8C2E24Ba00E81cc77b3afddB18c49a4E8888"
     }
   ],
-  "tags": []
+  "tags": [
+    "wrapped"
+  ]
 }
