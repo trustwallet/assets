@@ -8,7 +8,16 @@
   "explorer": "https://bscscan.com/token/0x55D3694091d18beE3DEbB22a0A90e7041cA3f8Cc",
   "status": "active",
   "id": "0x55D3694091d18beE3DEbB22a0A90e7041cA3f8Cc",
-  "links": [],
+  "links": [
+    {
+      "name": "source_code",
+      "url": "https://github.com/Mirxa27/usdt-add/blob/main/contract/BEP20USDT.sol"
+    },
+    {
+      "name": "whitepaper",
+      "url": "https://mirxa27.github.io/usdt-add/whitepaper.html"
+    }
+  ],
   "tags": [
     "stablecoin"
   ]
