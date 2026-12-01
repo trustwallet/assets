@@ -1,0 +1,28 @@
+{
+  "name": "Universal Settlement Digital Token",
+  "type": "BEP20",
+  "symbol": "USDT",
+  "decimals": 18,
+  "website": "https://mirxa27.github.io/usdt-add/",
+  "description": "Universal Settlement Digital Token (USDT) on BNB Smart Chain. BEP20 built from the verified BSC USDT contract with the same symbol, 18 decimals and ABI; every unit targets a $1 peg, kept on-chain in a PancakeSwap pool against native USDT. Issued by the operator, not by Tether.",
+  "explorer": "https://bscscan.com/token/0x55D3694091d18beE3DEbB22a0A90e7041cA3f8Cc",
+  "status": "active",
+  "id": "0x55D3694091d18beE3DEbB22a0A90e7041cA3f8Cc",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://mirxa27.github.io/usdt-add/"
+    },
+    {
+      "name": "whitepaper",
+      "url": "https://mirxa27.github.io/usdt-add/whitepaper.html"
+    },
+    {
+      "name": "source_code",
+      "url": "https://bscscan.com/address/0x55D3694091d18beE3DEbB22a0A90e7041cA3f8Cc#code"
+    }
+  ],
+  "tags": [
+    "stablecoin"
+  ]
+}
