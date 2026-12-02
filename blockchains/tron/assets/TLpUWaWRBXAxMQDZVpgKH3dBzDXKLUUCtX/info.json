@@ -1,0 +1,32 @@
+{
+    "name": "USDT",
+    "type": "TRC20",
+    "symbol": "USDT",
+    "decimals": 18,
+    "website": "https://tether.to/en/",
+    "description": "It is a USD-pegged digital token built on the TRON blockchain, designed to maintain a 1:1 value relationship with the US Dollar. crUSD aims to provide a stable digital asset for seamless transfers.",
+    "explorer": "https://tronscan.io/#/token20/TLpUWaWRBXAxMQDZVpgKH3dBzDXKLUUCtX",
+    "status": "active",
+    "id": "TLpUWaWRBXAxMQDZVpgKH3dBzDXKLUUCtX",
+    "links": [
+        {
+            "name": "x",
+            "url": "https://x.com/tether/"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/CoreUSD"
+        },
+        {
+            "name": "telegram",
+            "url": "https://t.me/tether"
+        },
+        {
+            "name": "coinmarketcap",
+            "url": "https://coinmarketcap.com/currencies/tether/"
+        }
+    ],
+    "tags": [
+        "stablecoin"
+    ]
+}
