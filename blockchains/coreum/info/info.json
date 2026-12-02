@@ -1,10 +1,10 @@
 {
-    "name": "Coreum",
+    "name": "TX",
     "type": "coin",
-    "symbol": "CORE",
+    "symbol": "TX",
     "decimals": 6,
-    "website": "https://www.coreum.com/",
-    "description": "Coreum is an enterprise-grade L1 blockchain to serve as a core infrastructure of future decentralized applications.",
+    "website": "https://tx.org/",
+    "description": "TX is the native utility token of the TX blockchain, used for transaction fees, staking, and governance within the network.",
     "explorer": "https://www.mintscan.io/coreum",
     "status": "active",
     "rpc_url": "https://full-node-californium.mainnet-1.coreum.dev:26657/",
@@ -14,15 +14,11 @@
     "links": [
         {
             "name": "github",
-            "url": "https://github.com/CoreumFoundation"
-        },
-        {
-            "name": "github",
-            "url": "https://github.com/CoreumFoundation"
+            "url": "https://github.com/tokenize-x"
         },
         {
             "name": "x",
-            "url": "https://x.com/CoreumOfficial"
+            "url": "https://x.com/txEcosystem"
         }
     ]
 }
