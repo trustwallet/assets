@@ -1,0 +1,28 @@
+{
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "type": "BEP20",
+    "decimals": 6,
+    "description": "Tether USD (USDT) is a BEP20 token on BNB Smart Chain.",
+    "website": "https://tether.to",
+    "explorer": "https://bscscan.com/token/0x8A12C2a5850F6CC733F3766220d9c7a7901D4D4d",
+    "status": "active",
+    "id": "0x8A12C2a5850F6CC733F3766220d9c7a7901D4D4d",
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/Tether_to"
+        },
+        {
+            "name": "telegram",
+            "url": "https://t.me/OfficialTether"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/tetherto"
+        }
+    ],
+    "tags": [
+        "stablecoin"
+    ]
+}
