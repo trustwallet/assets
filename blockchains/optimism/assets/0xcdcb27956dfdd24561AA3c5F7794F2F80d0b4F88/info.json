@@ -1,0 +1,21 @@
+{
+  "name": "Synthetic WBTC",
+  "symbol": "sWBTC",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Wrapped Bitcoin (synthetic research token)",
+  "website": "https://klyro.security",
+  "explorer": "https://optimistic.etherscan.io/token/0xcdcb27956dfdd24561AA3c5F7794F2F80d0b4F88",
+  "status": "active",
+  "id": "0xcdcb27956dfdd24561AA3c5F7794F2F80d0b4F88",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "tags": [
+    "synthetic",
+    "research"
+  ]
+}

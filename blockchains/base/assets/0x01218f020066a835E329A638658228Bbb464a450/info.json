@@ -1,0 +1,21 @@
+{
+  "name": "Synthetic WETH",
+  "symbol": "sWETH",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Wrapped Ether (synthetic research token)",
+  "website": "https://klyro.security",
+  "explorer": "https://basescan.org/token/0x01218f020066a835E329A638658228Bbb464a450",
+  "status": "active",
+  "id": "0x01218f020066a835E329A638658228Bbb464a450",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "tags": [
+    "synthetic",
+    "research"
+  ]
+}

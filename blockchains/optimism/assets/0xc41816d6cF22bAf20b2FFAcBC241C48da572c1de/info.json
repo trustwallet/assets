@@ -1,0 +1,21 @@
+{
+  "name": "Synthetic QQQ",
+  "symbol": "sQQQ",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Invesco QQQ ETF (synthetic research token)",
+  "website": "https://klyro.security",
+  "explorer": "https://optimistic.etherscan.io/token/0xc41816d6cF22bAf20b2FFAcBC241C48da572c1de",
+  "status": "active",
+  "id": "0xc41816d6cF22bAf20b2FFAcBC241C48da572c1de",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "tags": [
+    "synthetic",
+    "research"
+  ]
+}

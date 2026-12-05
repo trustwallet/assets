@@ -1,0 +1,21 @@
+{
+  "name": "Synthetic wstETH",
+  "symbol": "sWSTETH",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Wrapped staked Ether (synthetic research token)",
+  "website": "https://klyro.security",
+  "explorer": "https://basescan.org/token/0x82D1390B78A4de47C7B180D95d139fB7338Cc24a",
+  "status": "active",
+  "id": "0x82D1390B78A4de47C7B180D95d139fB7338Cc24a",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "tags": [
+    "synthetic",
+    "research"
+  ]
+}
