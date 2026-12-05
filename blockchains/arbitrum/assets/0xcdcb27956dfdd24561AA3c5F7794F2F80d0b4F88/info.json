@@ -1,0 +1,21 @@
+{
+  "name": "Synthetic Coinbase",
+  "symbol": "sCOIN",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Coinbase Global stock (synthetic research token)",
+  "website": "https://klyro.security",
+  "explorer": "https://arbiscan.io/token/0xcdcb27956dfdd24561AA3c5F7794F2F80d0b4F88",
+  "status": "active",
+  "id": "0xcdcb27956dfdd24561AA3c5F7794F2F80d0b4F88",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "tags": [
+    "synthetic",
+    "research"
+  ]
+}
