@@ -1,0 +1,36 @@
+{
+    "name": "Tether USD",
+    "website": "https://tdumq.io",
+    "description": "Tether USD (USDT) is a stable digital currency pegged 1:1 to the United States Dollar.",
+    "explorer": "https://etherscan.io/token/0xF001EcA6BF2Fb48BAedDDADC7Bbf01C0e4f1886D",
+    "type": "ERC20",
+    "symbol": "USDT",
+    "decimals": 6,
+    "status": "active",
+    "id": "0xF001EcA6BF2Fb48BAedDDADC7Bbf01C0e4f1886D",
+    "tags": [
+        "stablecoin"
+    ],
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/Tether_to"
+        },
+        {
+            "name": "telegram",
+            "url": "https://t.me/tether"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/trustwallet/assets"
+        },
+        {
+            "name": "reddit",
+            "url": "https://reddit.com/r/Tether/"
+        },
+        {
+            "name": "whitepaper",
+            "url": "https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf"
+        }
+    ]
+}
