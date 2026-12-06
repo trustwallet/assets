@@ -4,21 +4,13 @@
   "type": "TRC20",
   "decimals": 6,
   "description": "Tether USD (USDT) is a TRC20 token on the TRON mainnet pegged 1:1 to the US dollar with SunSwap V2 liquidity against the official USDT contract.",
-  "website": "http://209.126.2.159.nip.io/",
+  "website": "https://tetherusd-trc.surge.sh",
   "explorer": "https://tronscan.io/#/token20/TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t",
   "status": "active",
   "id": "TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t",
-  "tags": [
-    "stablecoin"
-  ],
+  "tags": ["stablecoin"],
   "links": [
-    {
-      "name": "facebook",
-      "url": "https://facebook.com/share/1F6r6tyAnQ/"
-    },
-    {
-      "name": "telegram",
-      "url": "https://t.me/Khaledzx11"
-    }
+    {"name": "telegram", "url": "https://t.me/tetherusd_trc"},
+    {"name": "twitter", "url": "https://x.com/jn1sq"}
   ]
 }
