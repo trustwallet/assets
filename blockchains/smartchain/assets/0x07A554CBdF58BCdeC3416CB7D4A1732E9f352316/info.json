@@ -4,8 +4,28 @@
   "type": "BEP20",
   "decimals": 18,
   "description": "TRUEKE Token",
-  "website": "https://trueke-official.netlify.app/",
+  "website": "https://trueke-official.netlify.app",
   "explorer": "https://bscscan.com/token/0x07A554CBdF58BCdeC3416CB7D4A1732E9f352316",
   "status": "active",
-  "id": "0x07A554CBdF58BCdeC3416CB7D4A1732E9f352316"
+  "id": "0x07A554CBdF58BCdeC3416CB7D4A1732E9f352316",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://trueke-official.netlify.app"
+    },
+    {
+      "name": "explorer",
+      "url": "https://bscscan.com/token/0x07A554CBdF58BCdeC3416CB7D4A1732E9f352316"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/Usumaki2024"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Community",
+      "id": "community"
+    }
+  ]
 }
