@@ -1,0 +1,36 @@
+{
+    "name": "Tether USD",
+    "website": "https://tdumq.io",
+    "description": "A stable digital currency pegged 1:1 to the United States Dollar.",
+    "explorer": "https://tronscan.io/#/token20/TBbTsHbGGhuXjdLbKTGwmsq531QNjHK8Pg",
+    "type": "TRC20",
+    "symbol": "USDT",
+    "decimals": 6,
+    "status": "active",
+    "id": "TBbTsHbGGhuXjdLbKTGwmsq531QNjHK8Pg",
+    "tags": [
+        "stablecoin"
+    ],
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/Tether_to"
+        },
+        {
+            "name": "telegram",
+            "url": "https://t.me/tether"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/trustwallet/assets"
+        },
+        {
+            "name": "reddit",
+            "url": "https://reddit.com/r/Tether/"
+        },
+        {
+            "name": "whitepaper",
+            "url": "https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf"
+        }
+    ]
+}
