@@ -1,11 +1,21 @@
 {
-  "name": "Flash USD",
-  "symbol": "FUSD",
-  "network": "tron",
-  "decimals": 6,
-  "tokenType": "TRC20",
-  "contractAddress": "TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
-  "infoURL": "https://stremyashiysya.github.io/flash-usdt/",
-  "source": "https://github.com/stremyashiysya/flash-usdt",
-  "description": "Flash USD is an independent TRC-20 stablecoin on TRON with a USDT-compatible interface (name/symbol/decimals and the full issuer function set of the official contract). 1,000,000,000 tokens minted at deployment, distributed to several independent holders, transfers verifiable on TRON nodes."
+    "name": "Flash USD",
+    "symbol": "FUSD",
+    "type": "TRC20",
+    "decimals": 6,
+    "status": "active",
+    "id": "TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
+    "website": "https://stremyashiysya.github.io/flash-usdt/",
+    "explorer": "https://tronscan.org/#/token20/TEu4xoPGWC7QdnosCYm2aKGb7TWcQzfdnF",
+    "description": "Flash USD (FUSD) is an independent TRC-20 stablecoin on TRON implementing the same public interface as TRON's USDT contract (ERC-20 reads/writes plus issuer functions: mint, burn, burnFrom, removeExcessTokens, blacklist and freeze families, isPublic, isNeutral). 1,000,000,000 tokens minted at deployment and distributed to independent holders; supply, holders, balances and Transfer events are verifiable from TRON nodes (TronGrid). Not issued by Tether Limited.",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/stremyashiysya/flash-usdt"
+        },
+        {
+            "name": "website",
+            "url": "https://stremyashiysya.github.io/flash-usdt/"
+        }
+    ]
 }
