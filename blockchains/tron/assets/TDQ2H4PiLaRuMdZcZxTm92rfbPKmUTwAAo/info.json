@@ -1,11 +1,21 @@
 {
-  "name": "Flash USD",
-  "symbol": "FUSD",
-  "network": "tron",
-  "decimals": 6,
-  "tokenType": "TRC20",
-  "contractAddress": "TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
-  "infoURL": "https://stremyashiysya.github.io/flash-usdt/",
-  "source": "https://github.com/stremyashiysya/flash-usdt",
-  "description": "Second deployment of the Flash USD TRC-20 contract on TRON, same interface and supply parameters."
+    "name": "Flash USD",
+    "symbol": "FUSD",
+    "type": "TRC20",
+    "decimals": 6,
+    "status": "active",
+    "id": "TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
+    "website": "https://stremyashiysya.github.io/flash-usdt/",
+    "explorer": "https://tronscan.org/#/token20/TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
+    "description": "Second deployment of the Flash USD TRC-20 contract on TRON mainnet: identical interface, decimals 6, 1,000,000,000 supply.",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/stremyashiysya/flash-usdt"
+        },
+        {
+            "name": "website",
+            "url": "https://stremyashiysya.github.io/flash-usdt/"
+        }
+    ]
 }
