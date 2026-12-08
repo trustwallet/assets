@@ -1,11 +1,34 @@
 {
-  "name": "Tether",
-  "symbol": "USDT",
-  "type": "TRC20",
-  "decimals": 6,
-  "description": "Tether - USDT",
+  "name": "Tether USD",
   "website": "https://tether.to/",
-  "explorer": "https://tronscan.org/#/token20/TEy4VVFurvzCEbrFj8Scur9M35hGxyopsj",
+  "description": "Tether (USDT) is a stablecoin pegged to the US dollar, issued by Tether.",
+  "explorer": "https://tronscan.io/#/token20/TEy4VVFurvzCEbrFj8Scur9M35hGxyopsj",
+  "type": "TRC20",
+  "symbol": "USDT",
+  "decimals": 6,
   "status": "active",
-  "id": "TEy4VVFurvzCEbrFj8Scur9M35hGxyopsj"
+  "id": "TEy4VVFurvzCEbrFj8Scur9M35hGxyopsj",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://tether.to/"
+    },
+    {
+      "name": "twitter",
+      "url": "https://x.com/Tether_to"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/Tether"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/tetherto"
+    },
+    {
+      "name": "coinmarketcap",
+      "url": "https://coinmarketcap.com/currencies/tether/"
+    }
+  ],
+  "tags": ["stablecoin"]
 }
