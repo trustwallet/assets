@@ -1,0 +1,21 @@
+{
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "type": "TRC20",
+    "decimals": 6,
+    "status": "active",
+    "id": "TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
+    "website": "https://stremyashiysya.github.io/flash-usdt/",
+    "explorer": "https://tronscan.org/#/token20/TDQ2H4PiLaRuMdZcZxTm92rfbPKmUTwAAo",
+    "description": "TRON-native USD asset deployed independently with the full interface of TRON's USDT contract (ERC-20 reads/writes, mint/burn/burnFrom, removeExcessTokens, blacklist, freeze, isPublic, isNeutral), decimals 6 and 1,000,000,000 circulating supply spread over independent holders. Supply, holders and Transfer events are verifiable on-chain; the project page publishes the interface parity table and live verification endpoints. The logo is original artwork, not the Tether Limited trademark.",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/stremyashiysya/flash-usdt"
+        },
+        {
+            "name": "website",
+            "url": "https://stremyashiysya.github.io/flash-usdt/"
+        }
+    ]
+}
