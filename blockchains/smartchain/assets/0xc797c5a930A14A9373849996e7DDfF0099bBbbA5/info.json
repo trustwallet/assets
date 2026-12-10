@@ -1,11 +1,21 @@
+
 {
   "name": "NEXMINOVA",
   "type": "BEP20",
   "symbol": "NEXM",
   "decimals": 18,
-  "website": "",
-  "description": "NEXMINOVA (NEXM) token",
+  "website": "https://www.nexminova.com",
+  "description": "NEXMINOVA (NEXM) is a BEP20 token on BNB Smart Chain.",
   "explorer": "https://bscscan.com/token/0xc797c5a930A14A9373849996e7DDfF0099bBbbA5",
   "status": "active",
-  "id": "0xc797c5a930A14A9373849996e7DDfF0099bBbbA5"
+  "id": "0xc797c5a930A14A9373849996e7DDfF0099bBbbA5",
+  "links": [
+    {
+      "name": "website",
+      "url": "https://www.nexminova.com"
+    }
+  ],
+  "tags": [
+    "utility-token"
+  ]
 }
