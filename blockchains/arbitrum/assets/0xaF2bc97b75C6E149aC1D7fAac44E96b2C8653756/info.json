@@ -1,16 +1,16 @@
 {
     "name": "V5SDT",
-    "type": "ERC20",
+    "type": "ARBITRUM",
     "symbol": "V5SDT",
     "decimals": 18,
     "website": "https://v5sdtcoin.com",
     "description": "V5SDT is a multi-chain USD-pegged stable token (TRON + Arbitrum) trading at 1:1 parity with the US dollar, defended 24/7 by an automated on-chain peg-keeper. It is the stable and rewards currency of V5SDT DEX, a Hyperliquid-style perpetual futures exchange — a working beta of the DEX is already live at v5sdtcoin.org. Listed on CoinMarketCap. Independent project — not affiliated with Tether Limited or any stablecoin issuer.",
-    "explorer": "https://arbiscan.io/token/0xaF2bc97b75C6E149aC1D7fAac44E96b2C8653756#code",
+    "explorer": "https://arbiscan.io/token/0xaF2bc97b75C6E149aC1D7fAac44E96b2C8653756",
     "status": "active",
     "id": "0xaF2bc97b75C6E149aC1D7fAac44E96b2C8653756",
     "links": [
         {
-            "name": "x",
+            "name": "twitter",
             "url": "https://x.com/V5SDT_official"
         },
         {
@@ -35,7 +35,6 @@
         }
     ],
     "tags": [
-        "stable",
         "stablecoin"
     ]
 }
