@@ -1,14 +1,19 @@
 {
     "name": "Tether USD",
-    "website": "https://tronscan.org/#/token20/TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
+    "website": "https://tronscan.io/#/token20/TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
     "description": "Tether USD (USDT) TRC20 token issued on the TRON network.",
-    "explorer": "https://tronscan.org/#/token20/TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
+    "explorer": "https://tronscan.io/#/token20/TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
     "type": "TRC20",
     "symbol": "USDT",
     "decimals": 6,
     "status": "active",
     "id": "TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
-    "links": [],
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/Mirxa27"
+        }
+    ],
     "tags": [
         "stablecoin"
     ]
