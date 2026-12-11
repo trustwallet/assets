@@ -1,21 +1,28 @@
 {
     "name": "MrNothing",
+    "type": "ERC20",
     "symbol": "MRN",
+    "decimals": 18,
     "website": "https://mrnothing.tech/token/",
     "description": "Fixed-supply ERC-20 on Base with no owner, no mint and no transfer fee; the unit of account for an autonomous agent swarm.",
     "explorer": "https://basescan.org/token/0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02",
-    "decimals": 18,
     "status": "active",
     "id": "0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02",
-    "type": "BASE",
+    "tags": [
+        "defi"
+    ],
     "links": [
-        {
-            "name": "website",
-            "url": "https://mrnothing.tech/token/"
-        },
         {
             "name": "whitepaper",
             "url": "https://mrnothing.tech/token/whitepaper/"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/Davidcarmelalex/MrNothing-Dispatches"
+        },
+        {
+            "name": "source_code",
+            "url": "https://basescan.org/address/0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02#code"
         }
     ]
 }
