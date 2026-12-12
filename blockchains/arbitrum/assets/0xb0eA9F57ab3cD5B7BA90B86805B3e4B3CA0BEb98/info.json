@@ -1,20 +1,24 @@
 {
   "name": "EXCORA",
+  "id": "0xb0eA9F57ab3cD5B7BA90B86805B3e4B3CA0BEb98",
   "website": "https://excora-3bcb0.web.app",
   "description": "EXCORA (XCR) ecosystem token.",
-  "explorer": "https://arbiscan.io/token/0xb0eA9F57ab3cD5B7BA90B86805B3e4B3CA0BEb98",
+  "explorer": "https://etherscan.io/token/0xb0eA9F57ab3cD5B7BA90B86805B3e4B3CA0BEb98",
   "type": "ERC20",
   "symbol": "XCR",
   "decimals": 18,
   "status": "active",
+  "tags": [
+    "defi"
+  ],
   "links": [
     {
       "name": "github",
       "url": "https://github.com/salmansamer827-cmyk"
     },
     {
-      "name": "x",
-      "url": "https://excora-3bcb0.web.app"
+      "name": "source_code",
+      "url": "https://github.com/salmansamer827-cmyk/assets"
     }
   ]
 }
