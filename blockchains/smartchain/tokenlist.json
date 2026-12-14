@@ -5,6 +5,16 @@
     "tokens": [
         {
             "chainId": 56,
+            "asset": "c20000714_t0x55d398537a087833b44d0b2b78190f04c583a1bb",
+            "type": "BEP20",
+            "address": "0x55d398537a087833b44d0b2b78190f04c583a1bb",
+            "name": "Tether USD",
+            "symbol": "USDT",
+            "decimals": 18,
+            "logoURI": "https://assets-cdn.trustwallet.com/blockchains/smartchain/assets/0x55d398537a087833b44d0b2b78190f04c583a1bb/logo.png"
+        },
+        {
+            "chainId": 56,
             "asset": "c20000714_t0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
             "type": "BEP20",
             "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
@@ -186,9 +196,7 @@
                 },
                 {
                     "base": "c20000714_t0x734D66f635523D7ddb7d2373C128333DA313041b"
-
                 },
-            
                 {
                     "base": "c20000714_t0xc748673057861a797275CD8A068AbB95A902e8de"
                 }
