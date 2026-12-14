@@ -9,8 +9,8 @@
   "status": "active",
   "id": "0xbD16ef22C7a929c1C9C1d0Bd10620F44a1db82Db",
   "links": [
-    "https://x.com/volkbit",
-    "https://t.me/volkbit"
+    { "name": "twitter", "url": "https://x.com/volkbit" },
+    { "name": "telegram", "url": "https://t.me/volkbit" }
   ],
   "tags": ["base", "defi"]
 }
