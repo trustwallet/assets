@@ -1,11 +1,21 @@
 {
-    "name": "BISON",
-    "symbol": "BSN",
-    "type": "BEP20",
-    "decimals": 18,
-    "description": "BISON identity is the bison: heavy, deliberate, and always moving forward.",
-    "website": "https://bisonbsn.dpdns.org/",
-    "explorer": "https://bscscan.com/token/0xf771013Bbb5023C6f8d8bfd5AA9FCb64bC19C744#transactions",
-    "status": "active",
-    "id": "0xf771013bbb5023c6f8d8bfd5aa9fcb64bc19c744"
+"name": "BISON",
+"symbol": "BSN",
+"type": "BEP20",
+"decimals": 18,
+"description": "BSN identity is the bison: heavy, deliberate, and always moving forward.",
+"website": "https://bisonbsn.dpdns.org/",
+"explorer": "https://bscscan.com/token/0xf771013bbb5023C6F8D8BFD5AA9FCB64BC19C744",
+"status": "active",
+"id": "0xf771013bbb5023C6F8D8BFD5AA9FCB64BC19C744",
+"tags": [
+"defi"
+],
+"socials": [
+
+{
+"name": "telegram",
+"url": "https://t.me/bisonbsn"
+}
+]
 }
