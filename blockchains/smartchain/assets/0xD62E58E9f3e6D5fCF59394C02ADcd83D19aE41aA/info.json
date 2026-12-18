@@ -2,13 +2,32 @@
     "name": "KASA-USD",
     "type": "BEP20",
     "symbol": "USDT.ks",
-    "decimals": 18,
+    "decimals": 12,
     "website": "https://kasagroups.com",
     "description": "1:1 USD-pegged BEP-20 settlement token on BNB Smart Chain with burned DEX liquidity powering the KASA Groups financial ecosystem.",
-    "explorer": "https://https://bscscan.com",
+    "explorer": "https://bscscan.com/token/0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
     "status": "active",
     "id": "0xD62E58E9f3e6D5fCF59394C02ADcd83D19aE41aA",
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/KASAGROUPS4U"
+        },
+        {
+            "name": "facebook",
+            "url": "https://www.facebook.com/share/1FGFxc7TzV/"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/kasagroups"
+        },
+        {
+            "name": "whitepaper",
+            "url": "https://kasagroups.com/whitepaper.html"
+        }
+    ],
     "tags": [
-        "stablecoin"
+        "stablecoin",
+        "defi"
     ]
 }
