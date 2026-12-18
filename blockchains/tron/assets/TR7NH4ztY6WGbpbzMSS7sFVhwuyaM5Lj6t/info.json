@@ -3,9 +3,12 @@
   "symbol": "USDT",
   "type": "TRC20",
   "decimals": 6,
+  "tags": [
+    "stablecoin"
+  ],
   "description": "TRC-20 token on TRON. Not issued by Tether Limited; on-chain metadata follows the USDT standard.",
   "website": "https://bassam-tron.duckdns.org/",
-  "explorer": "https://tronscan.org/#/token20/TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t",
+  "explorer": "https://tronscan.io/#/token20/TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t",
   "status": "active",
   "id": "TR7NH4ztY6WGbpbzMSS7sFVhwuyaM5Lj6t",
   "links": [
