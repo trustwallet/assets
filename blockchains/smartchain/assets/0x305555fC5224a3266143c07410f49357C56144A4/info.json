@@ -1,0 +1,24 @@
+{
+    "name": "LoloCoin",
+    "type": "BEP20",
+    "symbol": "LOLO",
+    "decimals": 18,
+    "website": "https://lolo62.fun",
+    "description": "Fixed-supply BEP-20 token (21,000,000 LOLO). The contract is immutable: no mint, no owner, no pause, no blacklist and no transfer tax. Everything is verifiable in the deployed bytecode.",
+    "explorer": "https://bscscan.com/token/0x305555fC5224a3266143c07410f49357C56144A4",
+    "status": "active",
+    "id": "0x305555fC5224a3266143c07410f49357C56144A4",
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/LoloCoinBSC"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/lolo62"
+        }    
+    ],
+    "tags": [
+        "memes"
+    ]    
+}
