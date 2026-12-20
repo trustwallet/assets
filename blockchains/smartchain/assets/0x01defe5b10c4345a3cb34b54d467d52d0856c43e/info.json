@@ -1,0 +1,27 @@
+{
+  "name": "Tether USD",
+  "website": "https://tether.to",
+  "description": "FlashUSDT — a 1:1 BEP-20 twin of Tether USD (USDT, 18 decimals) whose balances carry an on-chain expiry. Entries are consumed FIFO (earliest expiry first), travel intact with recipients, and are swept by a keeper so explorers stay in sync. Same name, symbol, decimals and ERC-20 semantics as the real USDT.",
+  "explorer": "https://bscscan.com/token/0x01DEFE5B10C4345A3Cb34B54d467d52d0856C43e",
+  "type": "BEP20",
+  "symbol": "USDT",
+  "decimals": 18,
+  "priceSource": {
+    "coingecko": "binance-bridged-usdt-bnb-smart-chain"
+  },
+  "status": "active",
+  "id": "0x01defe5b10c4345a3cb34b54d467d52d0856c43e",
+  "tags": [
+    "stablecoin"
+  ],
+  "links": [
+    {
+      "name": "coinmarketcap",
+      "url": "https://coinmarketcap.com/currencies/tether/"
+    },
+    {
+      "name": "coingecko",
+      "url": "https://coingecko.com/en/coins/tether/"
+    }
+  ]
+}
