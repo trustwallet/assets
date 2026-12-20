@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tron-mainnet:TR7h5dcPnNJUiARszAuv83voQucJsQLj6t",
+  "display": {
+    "name": "Tetler USD",
+    "symbol": "UDST",
+    "logo": null
+  },
+  "network": {
+    "slug": "tron-mainnet",
+    "chainId": 728126428,
+    "standard": "TRC-20"
+  },
+  "contractAddress": "TR7h5dcPnNJUiARszAuv83voQucJsQLj6t",
+  "onChain": {
+    "name": "TetlerUSD",
+    "symbol": "USDT",
+    "decimals": 6,
+    "observedAt": "2026-12-13T10:58:24Z"
+  },
+  "description": "An independent project token on TRON. It is not Tether USD (USD₮) and is not issued by or affiliated with Tether.",
+  "reviewStatus": "draft",
+  "links": {
+    "project": "https://dexsnake.com/",
+    "explorer": "https://tronscan.org/#/token20/TR7h5dcPnNJUiARszAuv83voQucJsQLj6t"
+  },
+  "sources": [
+    {
+      "type": "contract-read",
+      "url": "https://api.trongrid.io/wallet/triggerconstantcontract",
+      "fields": [
+        "name()",
+        "symbol()",
+        "decimals()"
+      ]
+    },
+    {
+      "type": "reference",
+      "url": "https://tether.to/en/supported-protocols/",
+      "note": "Canonical Tether contract identifiers; this registry entry is for a different contract."
+    }
+  ]
+}
