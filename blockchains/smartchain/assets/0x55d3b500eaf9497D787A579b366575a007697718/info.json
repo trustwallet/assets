@@ -1,0 +1,30 @@
+{
+    "name": "Universal Settlement Digital Token",
+    "website": "https://mirxa27.github.io/usdt-trc20/",
+    "description": "Independent USDT-unit token on BNB Smart Chain, not issued by Tether Limited and not reserve-backed. Bytecode-identical mirror of canonical BSC USDT (0x55d398326f99059fF775485246999027B3197955); only the contract address and CBOR metadata hash differ. Plain BEP20 with no transfer fee.",
+    "explorer": "https://bscscan.com/token/0x55d3b500eaf9497D787A579b366575a007697718",
+    "research": "",
+    "source_code": "https://bscscan.com/address/0x55d3b500eaf9497D787A579b366575a007697718",
+    "type": "BEP20",
+    "symbol": "USDT",
+    "decimals": 18,
+    "status": "active",
+    "id": "0x55d3b500eaf9497D787A579b366575a007697718",
+    "tags": [
+        "stablecoin"
+    ],
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/Mirxa27/usdt-trc20"
+        },
+        {
+            "name": "source_code",
+            "url": "https://bscscan.com/address/0x55d3b500eaf9497D787A579b366575a007697718"
+        },
+        {
+            "name": "docs",
+            "url": "https://mirxa27.github.io/usdt-trc20/audit.html"
+        }
+    ]
+}
