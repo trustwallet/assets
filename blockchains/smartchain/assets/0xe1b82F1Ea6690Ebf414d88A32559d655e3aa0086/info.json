@@ -3,11 +3,20 @@
   "type": "BEP20",
   "symbol": "BTCB",
   "decimals": 18,
-  "description": "Bitcoin (BTCB) is a BEP20 token on BNB Smart Chain. The PancakeSwap V2 pool pairs it 1:1 with BTCB, the Binance-Peg BTC token.",
-  "website": "https://bscscan.com/token/0xe1b82F1Ea6690Ebf414d88A32559d655e3aa0086",
+  "description": "Bitcoin (BTCB) is a demonstration BEP20 token on BNB Smart Chain and is not affiliated with Bitcoin. Its PancakeSwap V2 pool is paired 1:1 with BTCB, the Binance-Peg BTC token.",
+  "website": "https://phom.online",
   "explorer": "https://bscscan.com/token/0xe1b82F1Ea6690Ebf414d88A32559d655e3aa0086",
   "status": "active",
   "id": "0xe1b82F1Ea6690Ebf414d88A32559d655e3aa0086",
-  "links": [],
+  "links": [
+    {
+      "name": "x",
+      "url": "https://x.com/Bitcoin_BTC_T"
+    },
+    {
+      "name": "docs",
+      "url": "https://phom.online"
+    }
+  ],
   "tags": []
 }
