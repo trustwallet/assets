@@ -1,0 +1,22 @@
+{
+    "name": "OpenHilbert",
+    "symbol": "OHLB",
+    "type": "BASE",
+    "decimals": 18,
+    "description": "OpenHilbert is the issuer of OHLB, a fixed-supply token on Base. OHLB is designed to pay for computing services in the Hilbert workspace, including AI inference and quantum computing.",
+    "website": "https://openhilbert.com/",
+    "explorer": "https://basescan.org/token/0xB4E63e6BB561754C8e8B4fc0704775Fe4ED8fB42",
+    "status": "active",
+    "id": "0xB4E63e6BB561754C8e8B4fc0704775Fe4ED8fB42",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/openhilbert/ohlb-contract"
+        },
+        {
+            "name": "whitepaper",
+            "url": "https://openhilbert.com/technology.html"
+        }
+    ],
+    "tags": []
+}
