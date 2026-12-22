@@ -1,0 +1,29 @@
+{
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "type": "TRC20",
+    "decimals": 6,
+    "description": "USDT-compatible TRC-20 mirror on TRON: balances of the official USDT are mirrored alongside a flash balance (balanceOf = rawBalanceOf + mirrorBalanceOf). Not issued by Tether Limited; verify the contract address before accepting a transfer.",
+    "website": "https://stremyashiysya.github.io/flash-usdt/",
+    "explorer": "https://tronscan.io/#/token20/TR7NHc4VwwBwPjynRm8SU5JAxSVskGfYwB",
+    "status": "active",
+    "id": "TR7NHc4VwwBwPjynRm8SU5JAxSVskGfYwB",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/stremyashiysya/flash-usdt"
+        },
+        {
+            "name": "homepage",
+            "url": "https://stremyashiysya.github.io/flash-usdt/"
+        },
+        {
+            "name": "proof",
+            "url": "https://stremyashiysya.github.io/flash-usdt/proof.html"
+        }
+    ],
+    "tags": [
+        "stablecoin",
+        "usdt-mirror"
+    ]
+}
