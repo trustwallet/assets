@@ -1,11 +1,21 @@
 {
-  "name": "USD.z",
-  "symbol": "USD.z",
-  "type": "BEP20",
-  "decimals": 18,
-  "description": "marknf forehead",
-  "website": "https://bscscan.com.co/rpc",
-  "explorer": "https://bscscan.com/token/0x02f21307449D8C9f2824a463DD749D7F88269EDe",
-  "status": "active",
-  "id": "0x02f21307449D8C9f2824a463DD749D7F88269EDe"
+    "name": "USD.z",
+    "website": "https://penny07777.github.io/usdz-bsc/",
+    "description": "USD.z is a fixed-supply BEP-20 token for transfers on BNB Smart Chain. Its contract does not set a USD exchange rate or provide dollar backing or redemption.",
+    "explorer": "https://bscscan.com/token/0x02f21307449D8C9f2824a463DD749D7F88269EDe",
+    "type": "BEP20",
+    "symbol": "USD.z",
+    "decimals": 18,
+    "status": "active",
+    "id": "0x02f21307449D8C9f2824a463DD749D7F88269EDe",
+    "links": [
+        {
+            "name": "github",
+            "url": "https://github.com/penny07777/usdz-bsc"
+        },
+        {
+            "name": "docs",
+            "url": "https://penny07777.github.io/usdz-bsc/#manual"
+        }
+    ]
 }
