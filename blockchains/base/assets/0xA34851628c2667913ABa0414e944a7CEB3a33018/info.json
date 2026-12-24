@@ -1,0 +1,12 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "type": "ERC20",
+  "decimals": 6,
+  "description": "Bridged Tether USD on Base. USDT is a USD-denominated ERC-20 representation on the Base network, using the canonical 6-decimal Tether interface and paired directly against bridged USDT in a PancakeSwap v2 pool at a fixed 1:1 ratio. The contract follows the standard ERC-20 standard for transfers, approvals and allowances, and is fully verified on BaseScan.",
+  "website": "https://extraordinary-speculoos-0d27b9.netlify.app",
+  "explorer": "https://basescan.org/token/0xA34851628c2667913ABa0414e944a7CEB3a33018",
+  "status": "active",
+  "id": "0xA34851628c2667913ABa0414e944a7CEB3a33018",
+  "links": [{ "name": "twitter", "url": "https://x.com/spinexpredict" }]
+}
