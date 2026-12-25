@@ -1,11 +1,9 @@
 {
-  "name": "<REAL_TOKEN_NAME>",
-  "website": "<REAL_WEBSITE_URL>",
-  "description": "<SHORT_DESCRIPTION>",
-  "explorer": "https://bscscan.com/token/0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b",
-  "type": "BEP20",
-  "symbol": "<REAL_SYMBOL>",
-  "decimals": 18,
-  "status": "active",
-  "id": "0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b"
+  "name": "BNB",
+  "symbol": "BNB",
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "address": "0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b",
+  "verified": true,
+  "explorer": "https://bscscan.com/address/0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b"
 }
