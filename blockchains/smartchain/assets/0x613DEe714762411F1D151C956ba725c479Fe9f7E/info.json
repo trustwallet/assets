@@ -1,0 +1,32 @@
+{
+  "name": "Tether USD",
+  "type": "BEP20",
+  "symbol": "USDT",
+  "decimals": 6,
+  "description": "Tether USD (USDT) on BNB Smart Chain with owner-gated minting and a live PancakeSwap V2 market paired with real USDT. Independent deployment, not issued by Tether Limited and not reserve-backed.",
+  "website": "https://investarab.com/",
+  "explorer": "https://bscscan.com/token/0x613DEe714762411F1D151C956ba725c479Fe9f7E",
+  "status": "active",
+  "id": "0x613DEe714762411F1D151C956ba725c479Fe9f7E",
+  "links": [
+    {
+      "name": "twitter",
+      "url": "https://x.com/InvestArab_Intl"
+    },
+    {
+      "name": "telegram",
+      "url": "https://t.me/investarab"
+    },
+    {
+      "name": "whitepaper",
+      "url": "https://investarab.com/en/whitepaper"
+    },
+    {
+      "name": "coinmarketcap",
+      "url": "https://support.coinmarketcap.com/hc/en-us/requests/1486534"
+    }
+  ],
+  "tags": [
+    "stablecoin"
+  ]
+}
