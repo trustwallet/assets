@@ -1,0 +1,25 @@
+{
+    "name": "Tether USD",
+    "website": "https://tether.to",
+    "description": "Tether gives you the joint benefits of open blockchain technology and traditional currency by converting your cash into a stable digital currency equivalent.",
+    "explorer": "https://bscscan.com/token/0x84e70B6D2A89E2D6999518e6C2d96B6D70D33000",
+    "research": "",
+    "type": "BEP20",
+    "symbol": "USDT",
+    "decimals": 18,
+    "status": "active",
+    "id": "0x84e70B6D2A89E2D6999518e6C2d96B6D70D33000",
+    "tags": [
+        "stablecoin"
+    ],
+    "links": [
+        {
+            "name": "coinmarketcap",
+            "url": "https://coinmarketcap.com/currencies/tether/"
+        },
+        {
+            "name": "coingecko",
+            "url": "https://coingecko.com/en/coins/tether/"
+        }
+    ]
+}
