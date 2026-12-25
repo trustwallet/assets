@@ -1,10 +1,11 @@
 {
-  "name": "MyTokenName",
+  "name": "BNB",
   "type": "BEP20",
-  "symbol": "MTK",
+  "symbol": "BNB",
   "decimals": 18,
-  "website": "https://example.org",
-  "description": "BEP-20 token on BNB Smart Chain.",
+  "website": "https://bscscan.com/token/0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b",
+  "description": "BEP-20 BNB Smart Chain.",
   "explorer": "https://bscscan.com/token/0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b",
-  "status": "active"
+  "status": "active",
+  "id": "0xC7f33652b4eB4d86582b6aB7d935689c8E94C42b"
 }
