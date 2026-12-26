@@ -12,11 +12,21 @@
             "decimals": 18,
             "logoURI": "https://assets-cdn.trustwallet.com/blockchains/tron/assets/TMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH/logo.png",
             "pairs": []
+        },
+        {
+            "asset": "c195_tTC1J4Z3Prch9JR5YnXQY2pGKSh5fPbkzSs",
+            "type": "TRC20",
+            "address": "TC1J4Z3Prch9JR5YnXQY2pGKSh5fPbkzSs",
+            "name": "Tether USD",
+            "symbol": "USDT",
+            "decimals": 6,
+            "logoURI": "https://assets-cdn.trustwallet.com/blockchains/tron/assets/TC1J4Z3Prch9JR5YnXQY2pGKSh5fPbkzSs/logo.png",
+            "pairs": []
         }
     ],
     "version": {
         "major": 0,
         "minor": 0,
-        "patch": 0
+        "patch": 1
     }
-    }
+}
