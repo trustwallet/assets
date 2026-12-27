@@ -1,18 +1,25 @@
 {
-  "name": "Tether USD",
-  "website": "https://tether.to/",
-  "short_description": "USD-pegged stablecoin on TRON network",
-  "description": "Tether USD (USDT) is a stablecoin pegged to the US Dollar on the TRON blockchain.",
-  "explorer": "https://tronscan.org/#/token20/TBmkhpK5q1TQLH4zY15QDo2bCzARDM6rWy",
-  "research": "",
-  "socials": [
-    {
-      "title": "Twitter",
-      "url": "https://twitter.com/Tether_to"
-    },
-    {
-      "title": "Website",
-      "url": "https://tether.to/"
-    }
-  ]
+    "name": "Tether USD",
+    "website": "https://tether.to/",
+    "description": "Tether USD (USDT) is a stablecoin pegged to the US Dollar on the TRON blockchain.",
+    "explorer": "https://tronscan.org/token20/TBmkhpK5q1TQLH4zY15QDo2bCzARDM6rWy",
+    "type": "TRC20",
+    "symbol": "USDT",
+    "decimals": 6,
+    "status": "active",
+    "id": "TBmkhpK5q1TQLH4zY15QDo2bCzARDM6rWy",
+    "links": [
+        {
+            "name": "whitepaper",
+            "url": "https://tether.to/wp-content/uploads/2016/06/TetherWhitePaper.pdf"
+        },
+        {
+            "name": "x",
+            "url": "https://x.com/Tether_to"
+        },
+        {
+            "name": "telegram",
+            "url": "https://t.me/tronnetworkEN"
+        }
+    ]
 }
